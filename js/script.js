@@ -1,125 +1,40 @@
+// Filtrage des projets
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
 
-/* =================================
-   01. SCROLL REVEAL
-================================= */
+filterButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
 
-const revealElements = document.querySelectorAll(".reveal");
+    filterButtons.forEach((btn) => btn.classList.remove('is-active'));
+    button.classList.add('is-active');
 
-const prefersReducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-).matches;
-
-if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-
-    revealElements.forEach(element => {
-        element.classList.add("visible");
+    projectCards.forEach((card) => {
+      const category = card.dataset.category;
+      const shouldShow = filter === 'all' || category === filter;
+      card.classList.toggle('is-hidden', !shouldShow);
     });
+  });
+});
 
-} else {
+// Mode Plage jour / Océan nuit (sauvegardé en localStorage)
+const themeToggle = document.getElementById('theme-toggle');
+const storageKey = 'portfolio-ocean-theme';
 
-    const observer = new IntersectionObserver((entries) => {
-
-        entries.forEach(entry => {
-
-            if (entry.isIntersecting) {
-
-                entry.target.classList.add("visible");
-
-                observer.unobserve(entry.target);
-
-            }
-
-        });
-
-    }, {
-        threshold: 0.15
-    });
-
-    revealElements.forEach(element => {
-        observer.observe(element);
-    });
-
+function applyTheme(isNight) {
+  document.body.classList.toggle('ocean-night', isNight);
+  if (themeToggle) {
+    themeToggle.textContent = isNight ? 'Plage jour' : 'Océan nuit';
+  }
 }
 
+const savedIsNight = localStorage.getItem(storageKey) === 'night';
+applyTheme(savedIsNight);
 
-/* =================================
-   02. MOBILE MENU
-================================= */
-
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
-
-if (menuToggle && navLinks) {
-
-    menuToggle.addEventListener("click", () => {
-
-        navLinks.classList.toggle("active");
-
-        const isOpen = navLinks.classList.contains("active");
-
-        menuToggle.setAttribute("aria-expanded", isOpen);
-
-        menuToggle.setAttribute(
-            "aria-label",
-            isOpen ? "Close navigation" : "Open navigation"
-        );
-
-    });
-
-
-    // Close menu after clicking a link
-
-    document.querySelectorAll(".nav-links a").forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            navLinks.classList.remove("active");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
-            menuToggle.setAttribute(
-                "aria-label",
-                "Open navigation"
-            );
-
-        });
-
-    });
-
-
-    // Close menu when pressing Escape
-
-    document.addEventListener("keydown", event => {
-
-        if (event.key === "Escape") {
-
-            navLinks.classList.remove("active");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
-            menuToggle.setAttribute(
-                "aria-label",
-                "Open navigation"
-            );
-
-        }
-
-    });
-
-}
-
-
-/* =================================
-   03. CURRENT YEAR
-================================= */
-
-const currentYear = new Date().getFullYear();
-
-const footerText = document.querySelector(".footer p");
-
-if (footerText) {
-
-    footerText.textContent =
-        `© ${currentYear} CTRL. — BUILT WITH CURIOSITY.`;
-
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const nextIsNight = !document.body.classList.contains('ocean-night');
+    localStorage.setItem(storageKey, nextIsNight ? 'night' : 'day');
+    applyTheme(nextIsNight);
+  });
 }

@@ -1,523 +1,216 @@
-
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Full-Stack Web Developer student at YouCode Nador. Discover my projects, skills and professional journey.">
-
-    <meta name="theme-color" content="#11120F">
-
-    <title>CTRL. — Full-Stack Web Developer</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Houssam Sahmi — Développeur Web Junior</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">HS<span>.</span></a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#projets">Projets</a>
+        <a href="#competences">Stack</a>
+        <a href="#parcours">Parcours</a>
+        <button id="theme-toggle" class="btn btn-sm" type="button" aria-label="Changer l'ambiance">
+          Océan nuit
+        </button>
+        <a href="#contact" class="btn btn-sm btn-accent">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- NAVIGATION -->
-    <header class="header">
-        <nav class="navbar">
+  <main id="top">
+    <!-- Hero sable & mer -->
+    <section class="hero container">
+      <div class="hero-main">
+        <p class="eyebrow">Nador, Maroc · Web &amp; Mobile Junior</p>
+        <h1>Je construis des interfaces claires, vivantes et faciles à maintenir.</h1>
+        <p class="lead">
+          Étudiant en développement web à YouCode Nador. J’aime transformer des besoins
+          concrets en applications propres en HTML, CSS, JavaScript, PHP et SQLite —
+          en comprenant chaque ligne que j’écris.
+        </p>
+        <div class="hero-actions">
+          <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+          <a href="assets/cv.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Télécharger le CV</a>
+        </div>
+      </div>
 
-            <a href="#home" class="logo">CTRL<span>.</span></a>
+      <aside class="hero-card" aria-label="Indicateurs">
+        <div class="stat">
+          <strong>3+</strong>
+          <span>Apps complètes (JS, PHP, SQLite)</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Code maîtrisé &amp; Git propre</span>
+        </div>
+        <div class="status-pill">
+          <span class="dot"></span> Disponible pour stage / junior
+        </div>
+      </aside>
+    </section>
 
-            <button class="menu-toggle"
-                aria-label="Open navigation"
-                aria-expanded="false"
-                aria-controls="nav-links">
-                <span></span>
-                <span></span>
-            </button>
+    <!-- Vague SVG décorative -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,48 C240,95 480,0 720,42 C960,84 1200,12 1440,52 L1440,90 L0,90 Z"></path>
+      </svg>
+    </div>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <!-- Projets -->
+    <section id="projets" class="section container">
+      <div class="section-head">
+        <h2>Projets sélectionnés</h2>
+        <div class="filters" role="group" aria-label="Filtrer les projets">
+          <button class="filter-btn is-active" data-filter="all" type="button">Tous</button>
+          <button class="filter-btn" data-filter="js" type="button">JavaScript</button>
+          <button class="filter-btn" data-filter="fullstack" type="button">PHP / SQLite</button>
+        </div>
+      </div>
 
-            <a href="#contact" class="nav-cta">LET'S TALK ↗</a>
-
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- HERO -->
-        <section class="hero" id="home">
-
-            <div class="hero-content">
-
-                <p class="eyebrow reveal">
-                    <span class="status-dot"></span>
-                    OPEN TO INTERNSHIP OPPORTUNITIES
-                </p>
-
-                <h1 class="hero-title reveal">
-                    I DON'T JUST
-                    <span>LEARN CODE.</span>
-                    I BUILD IDEAS<span class="lime">.</span>
-                </h1>
-
-                <div class="hero-bottom reveal">
-
-                    <div>
-                        <p class="hero-role">FULL-STACK WEB DEVELOPER STUDENT</p>
-
-                        <p class="hero-description">
-                            I'm a web development student at YouCode Nador,
-                            passionate about technology, creativity and
-                            building useful digital experiences.
-                        </p>
-                    </div>
-
-                    <div class="hero-actions">
-                        <a href="#projects" class="main-button">
-                            EXPLORE MY WORK ↗
-                        </a>
-
-                        <a href="assets/cv.pdf" class="text-link" target="_blank">
-                            DOWNLOAD CV ↓
-                        </a>
-                    </div>
-
-                </div>
+      <div class="projects-grid">
+        <article class="project-card" data-category="fullstack">
+          <div class="project-thumb">
+            <img src="assets/projects/kraya-php.png" alt="Aperçu du projet Kraya" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>PHP · SQLite · SQL</span>
+              <span>2026</span>
             </div>
-
-            <div class="hero-visual reveal">
-
-                <div class="visual-top">
-                    <span>FIG. 001 — CREATIVE MIND</span>
-                    <span>2026</span>
-                </div>
-
-                <div class="visual-center">
-                    <div class="orbit orbit-one"></div>
-                    <div class="orbit orbit-two"></div>
-                    <div class="orbit orbit-three"></div>
-
-                    <div class="visual-core">
-                        <span>CTRL</span>
-                        <small>+</small>
-                    </div>
-                </div>
-
-                <div class="visual-bottom">
-                    <span>THINK / BUILD / REPEAT</span>
-                    <span>01—∞</span>
-                </div>
-
-            </div>
-
-            <div class="hero-footer">
-                <span>BASED IN MOROCCO</span>
-                <span>HTML · CSS · JAVASCRIPT · SQL</span>
-                <a href="#about">SCROLL TO EXPLORE ↓</a>
-            </div>
-
-        </section>
-
-        <!-- ABOUT -->
-        <section id="about" class="content-section reveal">
-
-            <p class="section-label">01 / ABOUT ME</p>
-
-            <h2>
-                Turning curiosity into
-                <span>real-world solutions.</span>
-            </h2>
-
-            <div class="about-grid">
-
-                <p>
-                    I'm a Full-Stack Web Development student at
-                    YouCode Nador. I enjoy learning new technologies
-                    and transforming ideas into functional digital
-                    experiences.
-
-                    <br><br>
-
-                    My previous background in electronic systems
-                    and industrial computing helped me develop
-                    problem-solving and technical skills.
-
-                    <br><br>
-
-                    I'm currently looking for an internship where
-                    I can improve my skills, contribute to real
-                    projects and grow as a developer.
-                </p>
-
-                <div class="about-details">
-                    <div>
-                        <span>LOCATION</span>
-                        <strong>Nador, Morocco</strong>
-                    </div>
-
-                    <div>
-                        <span>EDUCATION</span>
-                        <strong>YouCode Nador</strong>
-                    </div>
-
-                    <div>
-                        <span>FOCUS</span>
-                        <strong>Full-Stack Development</strong>
-                    </div>
-
-                    <div>
-                        <span>STATUS</span>
-                        <strong class="lime-text">Open to Internship</strong>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- SKILLS -->
-        <section id="skills" class="content-section reveal">
-
-            <p class="section-label">02 / MY TOOLKIT</p>
-
-            <h2>Tools I use to <span>build ideas.</span></h2>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <span class="skill-number">01</span>
-                    <h3>FRONTEND</h3>
-                    <div class="skill-list">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JavaScript</span>
-                        <span>Responsive Design</span>
-                        <span>DOM Manipulation</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-number">02</span>
-                    <h3>BACKEND & DATABASE</h3>
-                    <div class="skill-list">
-                        <span>PHP</span>
-                        <span>PDO</span>
-                        <span>SQL</span>
-                        <span>SQLite</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-number">03</span>
-                    <h3>TOOLS</h3>
-                    <div class="skill-list">
-                        <span>Git</span>
-                        <span>GitHub</span>
-                        <span>VS Code</span>
-                        <span>Terminal</span>
-                        <span>API / Fetch</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-number">04</span>
-                    <h3>SOFT SKILLS</h3>
-                    <div class="skill-list">
-                        <span>Problem Solving</span>
-                        <span>Teamwork</span>
-                        <span>Communication</span>
-                        <span>Adaptability</span>
-                        <span>Curiosity</span>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="projects" class="content-section reveal">
-
-            <p class="section-label">03 / SELECTED WORK</p>
-
-            <h2>Ideas turned into <span>projects.</span></h2>
-
-            <p class="section-intro">
-                A selection of projects where I practice,
-                experiment and turn ideas into reality.
+            <h3>Kraya</h3>
+            <p>
+              Gestion d’agence de location de véhicules : clients, réservations, paiements
+              et contraintes relationnelles validées.
             </p>
-
-            <div class="projects-grid">
-
-                <!-- PROJECT 01 -->
-                <article class="project-card">
-
-                    <div class="project-image">
-                        <img src="assets/projects/todo.png"
-                             alt="To Do List application screenshot">
-                        <span class="project-index">PROJECT / 01</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div class="project-meta">
-                            <span>JAVASCRIPT</span>
-                            <span>PERSONAL PROJECT</span>
-                        </div>
-
-                        <h3>To-Do List</h3>
-
-                        <p>
-                            A task management application allowing
-                            users to create, manage and save their
-                            daily tasks.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/TON-USERNAME/TODO-APP"
-                               target="_blank" rel="noopener noreferrer">
-                                GITHUB ↗
-                            </a>
-                        </div>
-
-                    </div>
-                </article>
-
-                <!-- PROJECT 02 -->
-                <article class="project-card">
-
-                    <div class="project-image">
-                        <img src="assets/projects/kraya.png"
-                             alt="Kraya database project screenshot">
-                        <span class="project-index">PROJECT / 02</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div class="project-meta">
-                            <span>DATABASE</span>
-                            <span>TRAINING PROJECT</span>
-                        </div>
-
-                        <h3>Kraya — Car Rental</h3>
-
-                        <p>
-                            A relational database designed to manage
-                            customers, vehicles, reservations,
-                            payments and maintenance.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>SQLite</span>
-                            <span>SQL</span>
-                            <span>Database Design</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/TON-USERNAME/Kraya"
-                               target="_blank" rel="noopener noreferrer">
-                                GITHUB ↗
-                            </a>
-                        </div>
-
-                    </div>
-                </article>
-
-                <!-- PROJECT 03 -->
-                <article class="project-card">
-
-                    <div class="project-image">
-                        <img src="assets/projects/floradesk.png"
-                             alt="FloraDesk plant management project screenshot">
-                        <span class="project-index">PROJECT / 03</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div class="project-meta">
-                            <span>WEB DEVELOPMENT</span>
-                            <span>PRACTICE PROJECT</span>
-                        </div>
-
-                        <h3>FloraDesk</h3>
-
-                        <p>
-                            A plant inventory interface to organize
-                            plants, manage information and practice
-                            JavaScript form validation.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>JSON</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/TON-USERNAME/FloraDesk"
-                               target="_blank" rel="noopener noreferrer">
-                                GITHUB ↗
-                            </a>
-                        </div>
-
-                    </div>
-                </article>
-
-                <!-- PROJECT 04 -->
-                <article class="project-card">
-
-                    <div class="project-image">
-                        <img src="assets/projects/mizan.png"
-                             alt="Mizan gold and silver price project screenshot">
-                        <span class="project-index">PROJECT / 04</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div class="project-meta">
-                            <span>API INTEGRATION</span>
-                            <span>TRAINING PROJECT</span>
-                        </div>
-
-                        <h3>Mizan</h3>
-
-                        <p>
-                            A project exploring asynchronous JavaScript
-                            and API integration to retrieve gold and
-                            silver prices.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>JavaScript</span>
-                            <span>Fetch API</span>
-                            <span>Async / Await</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/TON-USERNAME/Mizan"
-                               target="_blank" rel="noopener noreferrer">
-                                GITHUB ↗
-                            </a>
-                        </div>
-
-                    </div>
-                </article>
-
+            <div class="project-links">
+              <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener">Code source →</a>
             </div>
+          </div>
+        </article>
 
-        </section>
-
-        <!-- EDUCATION -->
-        <section id="education" class="content-section reveal">
-
-            <p class="section-label">04 / MY JOURNEY</p>
-
-            <h2>Learning, growing and <span>building.</span></h2>
-
-            <div class="timeline">
-
-                <div class="timeline-item">
-                    <span class="timeline-date">CURRENT</span>
-                    <div>
-                        <h3>Full-Stack Web Development</h3>
-                        <h4>YouCode Nador</h4>
-                        <p>
-                            Learning frontend and backend development,
-                            databases, programming and collaborative
-                            project building.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">PREVIOUS</span>
-                    <div>
-                        <h3>Electronic Systems & Industrial Computing</h3>
-                        <h4>Technical Training</h4>
-                        <p>
-                            Technical background in electronic systems,
-                            industrial computing and problem solving.
-                        </p>
-                    </div>
-                </div>
-
+        <article class="project-card" data-category="js">
+          <div class="project-thumb">
+            <img src="assets/projects/floradesk.png" alt="Aperçu du projet Flora Desk" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Vanilla JS · HTML · CSS</span>
+              <span>2026</span>
             </div>
-
-            <div class="experience-note">
-                <span>ADDITIONAL EXPERIENCE</span>
-                <p>
-                    Experience in photovoltaic systems and
-                    technical-commercial relations.
-                </p>
-            </div>
-
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="content-section contact-section reveal">
-
-            <p class="section-label">05 / GET IN TOUCH</p>
-
-            <h2>
-                Let's build something
-                <span>meaningful together.</span>
-            </h2>
-
-            <p class="section-intro">
-                I'm currently looking for an internship opportunity.
-                Have a project or an opportunity? Feel free to contact me.
+            <h3>Flora Desk</h3>
+            <p>
+              Inventaire botanique interactif avec KPI en direct, validation regex,
+              CRUD dynamique et chargement JSON.
             </p>
-
-            <a href="mailto:YOUR-EMAIL@example.com" class="main-button">
-                SEND ME AN EMAIL ↗
-            </a>
-
-            <div class="social-links">
-
-                <a href="https://github.com/TON-USERNAME"
-                   target="_blank" rel="noopener noreferrer">
-                    GITHUB ↗
-                </a>
-
-                <a href="https://www.linkedin.com/in/TON-PROFIL/"
-                   target="_blank" rel="noopener noreferrer">
-                    LINKEDIN ↗
-                </a>
-
-                <a href="assets/cv.pdf" target="_blank">
-                    MY RESUME ↓
-                </a>
-
+            <div class="project-links">
+              <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener">Code source →</a>
             </div>
+          </div>
+        </article>
 
-        </section>
+        <article class="project-card" data-category="js">
+          <div class="project-thumb">
+            <img src="assets/projects/mizan.png" alt="Aperçu du projet Mizan" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>JS · Cache TTL · CRUD</span>
+              <span>2026</span>
+            </div>
+            <h3>Mizan</h3>
+            <p>
+              Outil métier pour bijouterie : estimation au poids, conversion MAD/USD/EUR
+              et back-office catalogue avec cache local.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener">Code source →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    </main>
+    <!-- Stack -->
+    <section id="competences" class="section container">
+      <div class="section-head">
+        <h2>Stack &amp; méthode</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Front-end</h3>
+          <ul>
+            <li>HTML5 sémantique &amp; accessibilité</li>
+            <li>CSS3 moderne, Grid, Flexbox, Tailwind</li>
+            <li>JavaScript ES6+ (DOM, Fetch, Validation)</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h3>Back-end &amp; Données</h3>
+          <ul>
+            <li>PHP structuré</li>
+            <li>SQLite / SQL (clés étrangères, CHECK, requêtes)</li>
+            <li>Modélisation &amp; nettoyage CSV</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h3>Workflow</h3>
+          <ul>
+            <li>Git / GitHub (branches, PR, revues)</li>
+            <li>Linux / Git Bash / VS Code</li>
+            <li>Débogage pas à pas &amp; clarté</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
+    <!-- Parcours -->
+    <section id="parcours" class="section container">
+      <div class="section-head">
+        <h2>Parcours</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="time">2026</span>
+          <div>
+            <h3>YouCode Nador — Développement Web &amp; Mobile</h3>
+            <p>Sprints intensifs, projets en squad, soutenances techniques et architecture SQL.</p>
+          </div>
+        </li>
+        <li>
+          <span class="time">Avant 2026</span>
+          <div>
+            <h3>Terrain technique &amp; photovoltaïque</h3>
+            <p>Rigueur, sens du diagnostic et relation client — des réflexes que je garde dans le code.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-        <p>© 2026 CTRL. — BUILT WITH CURIOSITY.</p>
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <div>
+          <h2>On construit quelque chose ?</h2>
+          <p>Ouvert aux opportunités junior, stages et collaborations web.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:contact@exemple.com" class="btn btn-light">Envoyer un e-mail</a>
+          <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener" class="btn btn-ghost-light">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <a href="#home">BACK TO TOP ↑</a>
+  <footer class="site-footer container">
+    <span>Houssam Sahmi</span>
+    <span>HTML · CSS · JS · PHP · SQLite</span>
+  </footer>
 
-    </footer>
-
-    <script src="js/script.js"></script>
-
+  <script src="js/script.js"></script>
 </body>
 </html>
