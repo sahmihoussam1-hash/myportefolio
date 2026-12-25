@@ -6,9 +6,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="A creative web developer in progress. Exploring code, creativity and technology.">
+    <meta name="description" content="Full-Stack Web Developer student at YouCode Nador. Discover my projects, skills and professional journey.">
 
-    <title>CTRL. — Creative Developer</title>
+    <meta name="theme-color" content="#11120F">
+
+    <title>CTRL. — Full-Stack Web Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -23,35 +30,35 @@
 
             <button class="menu-toggle"
                 aria-label="Open navigation"
-                aria-expanded="false">
+                aria-expanded="false"
+                aria-controls="nav-links">
                 <span></span>
                 <span></span>
             </button>
 
-            <ul class="nav-links">
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <a href="#contact" class="nav-cta">
-                LET'S TALK ↗
-            </a>
+            <a href="#contact" class="nav-cta">LET'S TALK ↗</a>
 
         </nav>
     </header>
 
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- HERO -->
         <section class="hero" id="home">
 
             <div class="hero-content">
 
                 <p class="eyebrow reveal">
                     <span class="status-dot"></span>
-                    AVAILABLE FOR INTERNSHIPS · 2026
+                    OPEN TO INTERNSHIP OPPORTUNITIES
                 </p>
 
                 <h1 class="hero-title reveal">
@@ -62,22 +69,29 @@
 
                 <div class="hero-bottom reveal">
 
-                    <p class="hero-description">
-                        An aspiring web developer exploring
-                        the intersection of creativity,
-                        technology and problem-solving.
-                    </p>
+                    <div>
+                        <p class="hero-role">FULL-STACK WEB DEVELOPER STUDENT</p>
 
-                    <a href="#projects" class="main-button">
-                        EXPLORE MY WORK
-                        <span>↗</span>
-                    </a>
+                        <p class="hero-description">
+                            I'm a web development student at YouCode Nador,
+                            passionate about technology, creativity and
+                            building useful digital experiences.
+                        </p>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="main-button">
+                            EXPLORE MY WORK ↗
+                        </a>
+
+                        <a href="assets/cv.pdf" class="text-link" target="_blank">
+                            DOWNLOAD CV ↓
+                        </a>
+                    </div>
 
                 </div>
-
             </div>
 
-            <!-- VISUAL ELEMENT -->
             <div class="hero-visual reveal">
 
                 <div class="visual-top">
@@ -105,7 +119,7 @@
 
             <div class="hero-footer">
                 <span>BASED IN MOROCCO</span>
-                <span>HTML · CSS · JAVASCRIPT</span>
+                <span>HTML · CSS · JAVASCRIPT · SQL</span>
                 <a href="#about">SCROLL TO EXPLORE ↓</a>
             </div>
 
@@ -113,50 +127,394 @@
 
         <!-- ABOUT -->
         <section id="about" class="content-section reveal">
+
             <p class="section-label">01 / ABOUT ME</p>
-            <h2>Curiosity is my <span>starting point.</span></h2>
-            <p>
-                I am currently learning web development
-                and building practical projects to turn
-                my ideas into real experiences.
-            </p>
+
+            <h2>
+                Turning curiosity into
+                <span>real-world solutions.</span>
+            </h2>
+
+            <div class="about-grid">
+
+                <p>
+                    I'm a Full-Stack Web Development student at
+                    YouCode Nador. I enjoy learning new technologies
+                    and transforming ideas into functional digital
+                    experiences.
+
+                    <br><br>
+
+                    My previous background in electronic systems
+                    and industrial computing helped me develop
+                    problem-solving and technical skills.
+
+                    <br><br>
+
+                    I'm currently looking for an internship where
+                    I can improve my skills, contribute to real
+                    projects and grow as a developer.
+                </p>
+
+                <div class="about-details">
+                    <div>
+                        <span>LOCATION</span>
+                        <strong>Nador, Morocco</strong>
+                    </div>
+
+                    <div>
+                        <span>EDUCATION</span>
+                        <strong>YouCode Nador</strong>
+                    </div>
+
+                    <div>
+                        <span>FOCUS</span>
+                        <strong>Full-Stack Development</strong>
+                    </div>
+
+                    <div>
+                        <span>STATUS</span>
+                        <strong class="lime-text">Open to Internship</strong>
+                    </div>
+                </div>
+
+            </div>
+
         </section>
 
         <!-- SKILLS -->
         <section id="skills" class="content-section reveal">
-            <p class="section-label">02 / MY TOOLKIT</p>
-            <h2>Currently <span>exploring.</span></h2>
 
-            <div class="skill-list">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JAVASCRIPT</span>
-                <span>GIT</span>
-                <span>GITHUB</span>
+            <p class="section-label">02 / MY TOOLKIT</p>
+
+            <h2>Tools I use to <span>build ideas.</span></h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>FRONTEND</h3>
+                    <div class="skill-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                        <span>DOM Manipulation</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>BACKEND & DATABASE</h3>
+                    <div class="skill-list">
+                        <span>PHP</span>
+                        <span>PDO</span>
+                        <span>SQL</span>
+                        <span>SQLite</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>TOOLS</h3>
+                    <div class="skill-list">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>VS Code</span>
+                        <span>Terminal</span>
+                        <span>API / Fetch</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3>SOFT SKILLS</h3>
+                    <div class="skill-list">
+                        <span>Problem Solving</span>
+                        <span>Teamwork</span>
+                        <span>Communication</span>
+                        <span>Adaptability</span>
+                        <span>Curiosity</span>
+                    </div>
+                </div>
+
             </div>
+
         </section>
 
         <!-- PROJECTS -->
         <section id="projects" class="content-section reveal">
+
             <p class="section-label">03 / SELECTED WORK</p>
+
             <h2>Ideas turned into <span>projects.</span></h2>
-            <p>My projects will be presented here.</p>
+
+            <p class="section-intro">
+                A selection of projects where I practice,
+                experiment and turn ideas into reality.
+            </p>
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 01 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="assets/projects/todo.png"
+                             alt="To Do List application screenshot">
+                        <span class="project-index">PROJECT / 01</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-meta">
+                            <span>JAVASCRIPT</span>
+                            <span>PERSONAL PROJECT</span>
+                        </div>
+
+                        <h3>To-Do List</h3>
+
+                        <p>
+                            A task management application allowing
+                            users to create, manage and save their
+                            daily tasks.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/TON-USERNAME/TODO-APP"
+                               target="_blank" rel="noopener noreferrer">
+                                GITHUB ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- PROJECT 02 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="assets/projects/kraya.png"
+                             alt="Kraya database project screenshot">
+                        <span class="project-index">PROJECT / 02</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-meta">
+                            <span>DATABASE</span>
+                            <span>TRAINING PROJECT</span>
+                        </div>
+
+                        <h3>Kraya — Car Rental</h3>
+
+                        <p>
+                            A relational database designed to manage
+                            customers, vehicles, reservations,
+                            payments and maintenance.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>SQLite</span>
+                            <span>SQL</span>
+                            <span>Database Design</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/TON-USERNAME/Kraya"
+                               target="_blank" rel="noopener noreferrer">
+                                GITHUB ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- PROJECT 03 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="assets/projects/floradesk.png"
+                             alt="FloraDesk plant management project screenshot">
+                        <span class="project-index">PROJECT / 03</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-meta">
+                            <span>WEB DEVELOPMENT</span>
+                            <span>PRACTICE PROJECT</span>
+                        </div>
+
+                        <h3>FloraDesk</h3>
+
+                        <p>
+                            A plant inventory interface to organize
+                            plants, manage information and practice
+                            JavaScript form validation.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>JSON</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/TON-USERNAME/FloraDesk"
+                               target="_blank" rel="noopener noreferrer">
+                                GITHUB ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- PROJECT 04 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="assets/projects/mizan.png"
+                             alt="Mizan gold and silver price project screenshot">
+                        <span class="project-index">PROJECT / 04</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-meta">
+                            <span>API INTEGRATION</span>
+                            <span>TRAINING PROJECT</span>
+                        </div>
+
+                        <h3>Mizan</h3>
+
+                        <p>
+                            A project exploring asynchronous JavaScript
+                            and API integration to retrieve gold and
+                            silver prices.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>Fetch API</span>
+                            <span>Async / Await</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/TON-USERNAME/Mizan"
+                               target="_blank" rel="noopener noreferrer">
+                                GITHUB ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="content-section reveal">
+
+            <p class="section-label">04 / MY JOURNEY</p>
+
+            <h2>Learning, growing and <span>building.</span></h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span class="timeline-date">CURRENT</span>
+                    <div>
+                        <h3>Full-Stack Web Development</h3>
+                        <h4>YouCode Nador</h4>
+                        <p>
+                            Learning frontend and backend development,
+                            databases, programming and collaborative
+                            project building.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">PREVIOUS</span>
+                    <div>
+                        <h3>Electronic Systems & Industrial Computing</h3>
+                        <h4>Technical Training</h4>
+                        <p>
+                            Technical background in electronic systems,
+                            industrial computing and problem solving.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="experience-note">
+                <span>ADDITIONAL EXPERIENCE</span>
+                <p>
+                    Experience in photovoltaic systems and
+                    technical-commercial relations.
+                </p>
+            </div>
+
         </section>
 
         <!-- CONTACT -->
-        <section id="contact" class="content-section reveal">
-            <p class="section-label">04 / GET IN TOUCH</p>
-            <h2>Have an opportunity? <span>Let's talk.</span></h2>
-            <a href="mailto:your-email@example.com" class="main-button">
-                SAY HELLO ↗
+        <section id="contact" class="content-section contact-section reveal">
+
+            <p class="section-label">05 / GET IN TOUCH</p>
+
+            <h2>
+                Let's build something
+                <span>meaningful together.</span>
+            </h2>
+
+            <p class="section-intro">
+                I'm currently looking for an internship opportunity.
+                Have a project or an opportunity? Feel free to contact me.
+            </p>
+
+            <a href="mailto:YOUR-EMAIL@example.com" class="main-button">
+                SEND ME AN EMAIL ↗
             </a>
+
+            <div class="social-links">
+
+                <a href="https://github.com/TON-USERNAME"
+                   target="_blank" rel="noopener noreferrer">
+                    GITHUB ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/TON-PROFIL/"
+                   target="_blank" rel="noopener noreferrer">
+                    LINKEDIN ↗
+                </a>
+
+                <a href="assets/cv.pdf" target="_blank">
+                    MY RESUME ↓
+                </a>
+
+            </div>
+
         </section>
 
     </main>
 
+    <!-- FOOTER -->
     <footer class="footer">
+
         <p>© 2026 CTRL. — BUILT WITH CURIOSITY.</p>
+
         <a href="#home">BACK TO TOP ↑</a>
+
     </footer>
 
     <script src="js/script.js"></script>
