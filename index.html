@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta name="description" content="Houssam Sahmi, développeur web junior à Nador. Projets HTML, CSS, JavaScript, PHP et SQL." />
   <title>Houssam Sahmi — Développeur Web Junior</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -14,7 +17,8 @@
         <a href="#projets">Projets</a>
         <a href="#competences">Stack</a>
         <a href="#parcours">Parcours</a>
-        <button id="theme-toggle" class="btn btn-sm" type="button" aria-label="Changer l'ambiance">
+        <button id="theme-toggle" class="btn btn-sm" type="button"
+                aria-label="Changer l'ambiance" aria-pressed="false">
           Océan nuit
         </button>
         <a href="#contact" class="btn btn-sm btn-accent">Contact</a>
@@ -30,23 +34,23 @@
         <h1>Je construis des interfaces claires, vivantes et faciles à maintenir.</h1>
         <p class="lead">
           Étudiant en développement web à YouCode Nador. J’aime transformer des besoins
-          concrets en applications propres en HTML, CSS, JavaScript, PHP et SQLite —
+          concrets en applications propres en HTML, CSS, JavaScript, PHP et SQL —
           en comprenant chaque ligne que j’écris.
         </p>
         <div class="hero-actions">
           <a href="#projets" class="btn btn-primary">Voir mes projets</a>
-          <a href="assets/cv.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Télécharger le CV</a>
+          <a href="assets/cv.pdf" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Télécharger le CV</a>
         </div>
       </div>
 
       <aside class="hero-card" aria-label="Indicateurs">
         <div class="stat">
-          <strong>3+</strong>
-          <span>Apps complètes (JS, PHP, SQLite)</span>
+          <strong>3</strong>
+          <span>Projets complets (JS, PHP, SQL)</span>
         </div>
         <div class="stat">
-          <strong>100%</strong>
-          <span>Code maîtrisé &amp; Git propre</span>
+          <strong>PR</strong>
+          <span>Une branche par fonctionnalité, fusion par pull request</span>
         </div>
         <div class="status-pill">
           <span class="dot"></span> Disponible pour stage / junior
@@ -66,9 +70,9 @@
       <div class="section-head">
         <h2>Projets sélectionnés</h2>
         <div class="filters" role="group" aria-label="Filtrer les projets">
-          <button class="filter-btn is-active" data-filter="all" type="button">Tous</button>
-          <button class="filter-btn" data-filter="js" type="button">JavaScript</button>
-          <button class="filter-btn" data-filter="fullstack" type="button">PHP / SQLite</button>
+          <button class="filter-btn is-active" data-filter="all" type="button" aria-pressed="true">Tous</button>
+          <button class="filter-btn" data-filter="js" type="button" aria-pressed="false">JavaScript</button>
+          <button class="filter-btn" data-filter="fullstack" type="button" aria-pressed="false">PHP / SQL</button>
         </div>
       </div>
 
@@ -79,16 +83,16 @@
           </div>
           <div class="project-body">
             <div class="project-meta">
-              <span>PHP · SQLite · SQL</span>
+              <span>PHP · MySQL · PDO</span>
               <span>2026</span>
             </div>
             <h3>Kraya</h3>
             <p>
-              Gestion d’agence de location de véhicules : clients, réservations, paiements
-              et contraintes relationnelles validées.
+              Gestion d’agence de location de véhicules : clients, véhicules, réservations,
+              paiements et entretiens, avec requêtes préparées et validation des données.
             </p>
             <div class="project-links">
-              <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener">Code source →</a>
+              <a href="https://github.com/sahmihoussam1-hash/Kari-php" target="_blank" rel="noopener noreferrer">Code source →</a>
             </div>
           </div>
         </article>
@@ -108,7 +112,8 @@
               CRUD dynamique et chargement JSON.
             </p>
             <div class="project-links">
-              <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener">Code source →</a>
+              <!-- TODO : remplace NOM-DU-DEPOT par le vrai nom du dépôt Flora Desk -->
+              <a href="https://github.com/sahmihoussam1-hash/NOM-DU-DEPOT" target="_blank" rel="noopener noreferrer">Code source →</a>
             </div>
           </div>
         </article>
@@ -128,7 +133,8 @@
               et back-office catalogue avec cache local.
             </p>
             <div class="project-links">
-              <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener">Code source →</a>
+              <!-- TODO : remplace NOM-DU-DEPOT par le vrai nom du dépôt Mizan -->
+              <a href="https://github.com/sahmihoussam1-hash/NOM-DU-DEPOT" target="_blank" rel="noopener noreferrer">Code source →</a>
             </div>
           </div>
         </article>
@@ -152,8 +158,8 @@
         <div class="skill-box">
           <h3>Back-end &amp; Données</h3>
           <ul>
-            <li>PHP structuré</li>
-            <li>SQLite / SQL (clés étrangères, CHECK, requêtes)</li>
+            <li>PHP procédural, PDO et requêtes préparées</li>
+            <li>MySQL et SQLite (clés étrangères, CHECK, jointures)</li>
             <li>Modélisation &amp; nettoyage CSV</li>
           </ul>
         </div>
@@ -161,7 +167,7 @@
           <h3>Workflow</h3>
           <ul>
             <li>Git / GitHub (branches, PR, revues)</li>
-            <li>Linux / Git Bash / VS Code</li>
+            <li>Terminal / Git Bash / VS Code</li>
             <li>Débogage pas à pas &amp; clarté</li>
           </ul>
         </div>
@@ -199,8 +205,9 @@
           <p>Ouvert aux opportunités junior, stages et collaborations web.</p>
         </div>
         <div class="contact-actions">
-          <a href="mailto:contact@exemple.com" class="btn btn-light">Envoyer un e-mail</a>
-          <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener" class="btn btn-ghost-light">GitHub</a>
+          <!-- TODO : remplace TON_EMAIL_ICI par ton vrai e-mail professionnel -->
+          <a href="mailto:TON_EMAIL_ICI" class="btn btn-light">Envoyer un e-mail</a>
+          <a href="https://github.com/sahmihoussam1-hash" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light">GitHub</a>
         </div>
       </div>
     </section>
@@ -208,9 +215,9 @@
 
   <footer class="site-footer container">
     <span>Houssam Sahmi</span>
-    <span>HTML · CSS · JS · PHP · SQLite</span>
+    <span>HTML · CSS · JS · PHP · SQL</span>
   </footer>
 
- <script src="js/script.js" defer></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
